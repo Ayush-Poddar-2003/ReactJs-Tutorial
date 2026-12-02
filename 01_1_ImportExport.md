@@ -1,6 +1,5 @@
 # <center>IMPORT EXPORT
 
-
 #### <center>- Method 1 -
 ```jsx
 // app.jsx
@@ -17,7 +16,6 @@ export default Custom;
 `default` => Main component, one default at a time
 ```jsx
 // Importing in any other file
-import Custom form "./App.jsx"
 import CustomAnyNameYouCan form "./App.jsx"
 ```
 
